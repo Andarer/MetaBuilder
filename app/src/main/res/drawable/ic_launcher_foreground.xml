@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Code bracket builder logo centered nicely -->
+    <!-- Left Bracket -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M32,34 L18,54 L32,74 L37,69 L26,54 L37,39 Z" />
+    <!-- Right Bracket -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M76,34 L90,54 L76,74 L71,69 L82,54 L71,39 Z" />
+    <!-- Center layered blocks representing modular build layers -->
+    <!-- Bottom layer -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M42,62 h24 v6 h-24 z" />
+    <!-- Middle layer -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M45,52 h18 v8 h-18 z" />
+    <!-- Top layer/crown -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M48,42 h12 v8 h-12 z" />
+    <!-- Tech node spark on top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,34 h4 v4 h-4 z" />
+</vector>

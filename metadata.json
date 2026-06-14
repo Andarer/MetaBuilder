@@ -1,0 +1,6 @@
+{
+  "name": "MetaBuilder",
+  "description": "AI-powered Android application factory and project ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">MetaBuilder</string>
+    <string name="slogan">From idea to application</string>
+
+    <!-- Navigation Drawer & Bottom Nav -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_ai_builder">AI Builder</string>
+    <string name="nav_build_center">Build Center</string>
+    <string name="nav_notes">Notes &amp; Ideas</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_github">GitHub</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Dashboard Screen -->
+    <string name="total_projects">Total Projects</string>
+    <string name="active_projects">Active Projects</string>
+    <string name="archived_projects">Archived Projects</string>
+    <string name="build_statistics">Build Stats</string>
+    <string name="ai_usage_stats">AI Usage</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="recent_builds">Recent Builds</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="create_project_action">Create Project</string>
+    <string name="generate_prompt_action">Generate Prompt</string>
+    <string name="create_repo_action">Create Repository</string>
+    <string name="open_builder_action">Open Builder</string>
+    <string name="start_build_action">Start Build</string>
+
+    <!-- General actions -->
+    <string name="search_placeholder">Search…</string>
+    <string name="filter_all">All</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_newest">Newest First</string>
+    <string name="sort_oldest">Oldest First</string>
+    <string name="sort_alphabetical">Alphabetical</string>
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="favorite">Favorite</string>
+    <string name="unfavorite">Unfavorite</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="select_category">Select Category</string>
+
+    <!-- Categories -->
+    <string name="cat_android">Android</string>
+    <string name="cat_website">Website</string>
+    <string name="cat_backend">Backend</string>
+    <string name="cat_telegram">Telegram Bot</string>
+    <string name="cat_ai_agent">AI Agent</string>
+    <string name="cat_cms">CMS</string>
+    <string name="cat_saas">SaaS</string>
+    <string name="cat_utility">Utility</string>
+    <string name="cat_other">Other</string>
+
+    <!-- AI Builder Screen -->
+    <string name="ai_builder_title">AI Specification Builder</string>
+    <string name="ai_input_placeholder">Describe your project idea in detail (e.g. \"Offline-first task tracker with local sqlite backup...\")</string>
+    <string name="generate_spec_btn">Generate Specification</string>
+    <string name="spec_technical">Technical Specification</string>
+    <string name="spec_requirements">Product Requirements</string>
+    <string name="spec_roadmap">Roadmap &amp; Dev Plan</string>
+    <string name="spec_structure">Folder Structure &amp; Arch</string>
+    <string name="provider_config">Provider Settings</string>
+    <string name="api_key_secure_warning">Your keys are secured in App Keystore.</string>
+
+    <!-- Prompt Generator -->
+    <string name="prompt_generator_title">Prompt Generator</string>
+    <string name="prompt_category">Prompt Target</string>
+    <string name="prompt_save_success">Prompt saved successfully.</string>
+
+    <!-- Templates -->
+    <string name="templates_title">Templates</string>
+    <string name="template_builtin">Built-in</string>
+    <string name="template_custom">Custom</string>
+    <string name="create_template">Create Template</string>
+
+    <!-- Notes & Ideas -->
+    <string name="notes_title">Notes &amp; Research</string>
+    <string name="note_markdown_preview">Markdown Preview</string>
+    <string name="note_import">Import Notes</string>
+    <string name="note_export">Export Notes</string>
+    <string name="pin_note">Pin Note</string>
+    <string name="unpin_note">Unpin Note</string>
+
+    <!-- GitHub Integration -->
+    <string name="github_integration_title">GitHub Client</string>
+    <string name="github_token_placeholder">Personal Access Token (PAT)</string>
+    <string name="github_auth_btn">Authenticate GitHub</string>
+    <string name="github_repos">GitHub Repositories</string>
+    <string name="github_create_repo">Create Repository</string>
+    <string name="github_clone">Clone</string>
+    <string name="github_commit_push">Commit and Push</string>
+    <string name="github_workflow_status">Workflow Monitor</string>
+    <string name="github_releases">Releases</string>
+
+    <!-- Build Center -->
+    <string name="build_center_title">Build Center</string>
+    <string name="build_queue">Build Queue</string>
+    <string name="build_history">Build History</string>
+    <string name="download_apk">Download APK</string>
+    <string name="build_logs">Logs</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">App Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="theme_dark">Dark Theme</string>
+    <string name="settings_language">Language / Язык / Мова</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_uk">Українська</string>
+    <string name="security_settings">Security Settings</string>
+    <string name="about_developer">MetaBuilder v1.0.0. Developed for full software cycle on hand.</string>
+
+    <!-- Project Active Statuses -->
+    <string name="status_generation">Generation</string>
+    <string name="status_compilation">Compilation</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_failed">Failed</string>
+</resources>
